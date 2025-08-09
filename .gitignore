@@ -1,0 +1,27 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+
+# SQLite database
+rev_vault.db
+rev_vault.db-shm
+rev_vault.db-wal
+*.sqlite
+*.sqlite3
+
+# macOS cruft
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python virtual environments
+.venv/
+venv/
+env/
+**/.Python
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
